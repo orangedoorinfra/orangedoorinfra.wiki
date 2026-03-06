@@ -81,6 +81,7 @@ Ans: Yes, due to its prime location, rental potential, and rising commercial dem
 **Q5. When will M3M The Line be completed?**
 
 Ans: The expected possession date of the project is July 2028. 
+
 **Source URL:** https://www.whizolosophy.com/category/altruism-kindness/article-column/m3m-the-line-sector-72-noida-price-shop-size-location-investment-opportunity
 
 Address:- 7th Floor, QuickTouch Building, Plot No. 28, Sector 136, Noida, Uttar Pradesh 201304.
