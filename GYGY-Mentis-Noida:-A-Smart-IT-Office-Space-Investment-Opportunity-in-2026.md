@@ -11,6 +11,7 @@ This project is planned to meet the needs of startups, IT firms, and corporate o
 
 Noida has become one of the top destinations for IT and commercial investments. With growing infrastructure and demand for office spaces, projects like GYGY Mentis are becoming highly attractive.
 **Here’s why:**
+
 **1. Prime Location Advantage**
 
 The location plays a big role in any commercial investment. GYGY Mentis is situated in a well-connected area with smooth access to major roads, metro stations, and business hubs. This ensures better footfall and long-term demand.
