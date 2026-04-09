@@ -30,7 +30,7 @@ If you are searching for small office space in Noida or flexible commercial unit
 These flexible sizes make it suitable for startups, freelancers, and established companies.
 ## Price Details – Latest 2026 Update
 For those looking for affordable commercial property in Noida, ACE Hive offers competitive pricing:
-* **Starting Price:****Starting Price:** Approx. ₹35 Lakhs onwards
+* **Starting Price:** Approx. ₹35 Lakhs onwards
 * Pricing varies based on size, floor, and location within the project
 Compared to other commercial projects on Noida Expressway, this project offers value-for-money investment with high growth potential.
 ## Key Features & Amenities
